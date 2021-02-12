@@ -9,7 +9,7 @@ En esta sección encontrarás las reglas de juego para colaborar en el mantenimi
 
 Te invitamos a consultar los siguientes apartados:
 
-:calendar: [Tablero **TODO** de LEILS](https://github.com/users/ucd-dnp/projects/3)
+:calendar: [Tablero **TODO** de LEILA](https://github.com/users/ucd-dnp/projects/3)
 
 :question: [Guía para hacer preguntas de uso, reportar errores y solicitar nuevas características para LEILA](https://github.com/ucd-dnp/leila/wiki/Gu%C3%ADa-para-hacer-preguntas-de-uso,-reportar-errores-y-solicitar-nuevas-caracter%C3%ADsticas-para-LEILA)
 
