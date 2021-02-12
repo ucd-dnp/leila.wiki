@@ -13,6 +13,6 @@ Te invitamos a consultar los siguientes apartados:
 
 :question: [Guía para hacer preguntas de uso, reportar errores y solicitar nuevas características para LEILA](https://github.com/ucd-dnp/leila/wiki/Gu%C3%ADa-para-hacer-preguntas-de-uso,-reportar-errores-y-solicitar-nuevas-caracter%C3%ADsticas-para-LEILA)
 
-:hammer: [Guía para hacer contribuciones y pull-request a ConTexto](https://github.com/ucd-dnp/ConTexto/wiki/Gu%C3%ADa-para-hacer-contribuciones-a-la-librer%C3%ADa-ConTexto)
+:hammer: [Guía para hacer contribuciones y pull-request a LEILA](https://github.com/ucd-dnp/leila/wiki/Gu%C3%ADa-para-hacer-contribuciones-a-LEILA)
 
 :octocat: [Reglas de comunidad](https://github.com/ucd-dnp/leila/wiki/Reglas-de-comunidad)
