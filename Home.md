@@ -15,6 +15,8 @@ Te invitamos a consultar los siguientes apartados:
 
 :question: [Guía para hacer preguntas de uso, reportar errores y solicitar nuevas características para LEILA](https://github.com/ucd-dnp/leila/wiki/Gu%C3%ADa-para-hacer-preguntas-de-uso,-reportar-errores-y-solicitar-nuevas-caracter%C3%ADsticas-para-LEILA)
 
+:memo: [Control de cambios de LEILA](https://github.com/ucd-dnp/leila/wiki/Changelog)
+
 :hammer: [Guía para hacer contribuciones y pull-request a LEILA](https://github.com/ucd-dnp/leila/wiki/Gu%C3%ADa-para-hacer-contribuciones-a-LEILA)
 
 :octocat: [Reglas de comunidad](https://github.com/ucd-dnp/leila/wiki/Reglas-de-comunidad)
