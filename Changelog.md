@@ -2,7 +2,7 @@
 
 Todos los cambios importantes de esta librería serán documentados en este archivo.
 
-## 0.2.0 (2021-12-07)
+## 0.2 (2021-12-07)
 ### Agregado
 - Se agrega sección ***Columnas en este conjunto de datos*** en reportes generados para conjuntos del portal de [Datos Abiertos Colombia ](https://www.datos.gov.co/) mediante la función [generar_reporte()]() del módulo *reporte*.
 - Se agregó la función [DatosGov.metadatos()]() para consultar los metadatos del conjunto de datos de interés publicado en el portal de [Datos Abiertos Colombia ](https://www.datos.gov.co/).
