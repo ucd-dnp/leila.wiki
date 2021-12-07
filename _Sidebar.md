@@ -11,4 +11,6 @@
 
 :hammer: [Guía para hacer contribuciones y pull-request a LEILA](https://github.com/ucd-dnp/leila/wiki/Gu%C3%ADa-para-hacer-contribuciones-a-LEILA)
 
+:memo: [Changelog](https://github.com/ucd-dnp/leila/wiki/Changelog)
+
 :octocat: [Reglas de comunidad](https://github.com/ucd-dnp/leila/wiki/Reglas-de-comunidad)
