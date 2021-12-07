@@ -4,7 +4,9 @@
  [![PyPI license](https://img.shields.io/pypi/l/leila.svg)](https://pypi.org/project/leila/) [![Downloads](https://pepy.tech/badge/leila)](https://pepy.tech/project/leila) [![GitHub forks](https://img.shields.io/github/forks/ucd-dnp/leila.svg?style=social&label=Fork&maxAge=2592000)](https://github.com/ucd-dnp/leila/)
 
 
-En esta sección encontrarás las reglas de juego para colaborar en el mantenimiento y desarrollo de funcionalidades de la librería LEILS. Esto hará más fácil la interacción entre la Unidad de Cientificos de Datos y la comunidad.
+En esta sección encontrarás las reglas de juego para colaborar en el mantenimiento y desarrollo de funcionalidades de la librería LEILA. Esto hará más fácil la interacción entre la Unidad de Cientificos de Datos y la comunidad.
+
+Te invitamos a consultar los siguientes apartados:
 
 
 Te invitamos a consultar los siguientes apartados:
